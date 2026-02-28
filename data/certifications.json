@@ -1,0 +1,46 @@
+[
+  {
+    "logo": "assets/logos/microsoft.jpg",
+    "title": "AZ-900: Azure Fundamentals",
+    "issuer": "Microsoft",
+    "issued": "2026-02",
+    "credentialId": "9E41ED88DBD7ECEE",
+    "link": "https://learn.microsoft.com/es-es/users/javierbarrancocastro-4613/credentials/9e41ed88dbd7ecee"
+  },
+  {
+    "logo": "assets/logos/udemy.jpg",
+    "title": "Máster en Programación de Videojuegos con Unity® 2021 y C#",
+    "issuer": "Udemy",
+    "issued": "2024-04",
+    "skills": ["C#", "Unity 3D"],
+    "link": "https://learn.microsoft.com/es-es/users/javierbarrancocastro-4613/credentials/9e41ed88dbd7ecee"
+  },
+  {
+    "logo": "assets/logos/cisco.jpg",
+    "title": "CyberOps Associate",
+    "issuer": "Cisco Networking Academy",
+    "issued": "2023-07",
+    "link": "https://www.credly.com/badges/cea59809-f10d-408d-b3c1-ddab62c8ab3a/linked_in_profile"
+  },
+  {
+    "logo": "assets/logos/cisco.jpg",
+    "title": "CCNA: Introduction to Networks",
+    "issuer": "Cisco Networking Academy",
+    "issued": "2023-04",
+    "link": "https://www.credly.com/badges/60febd34-679f-4ac1-a0a2-a78f98f0cdc8"
+  },
+  {
+    "logo": "assets/logos/manpower.jpg",
+    "title": "Pack SOFT SKILLS",
+    "issuer": "ManpowerGroup",
+    "issued": "2023-03",
+    "link": "https://drive.google.com/file/d/14TJmdcuVvXPQQ31slGo5d-cSOCIJs4s4/view"
+  },
+  {
+    "logo": "assets/logos/cambridge.jpg",
+    "title": "B2 - First Certificate in English (FCE)",
+    "issuer": "Cambridge English",
+    "issued": "2018-03",
+    "link": null
+  }
+]

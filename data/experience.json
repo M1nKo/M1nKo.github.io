@@ -1,0 +1,48 @@
+[
+  {
+    "company": "Plexus Tech",
+    "logo": "assets/logos/plexus.jpg",
+    "role": ".NET Full Stack Developer",
+    "type": "Jornada completa",
+    "location": "Sevilla, Andalucía, España · En remoto",
+    "start": "2025-10",
+    "end": null,
+    "description": [
+      "Formando parte del equipo de desarrollo de Iberostar, participando activamente en la evolución y mantenimiento de una plataforma clave dentro del sector hotelero. Mi labor se centra en el análisis técnico, resolución de incidencias complejas y la implementación de mejoras.",
+      "Trabajo con un stack tecnológico que utiliza .NET Framework (C#) para el desarrollo de APIs REST, Vue.js en el front-end y PostgreSQL como base de datos. Gestionamos el ciclo completo de tareas a través de Azure DevOps, siguiendo metodologías ágiles en colaboración con el equipo DevOps."
+    ],
+    "technologies": [".NET Framework", "PostgreSQL", "Vue.js", "Azure DevOps", "Node", "Redis"]
+  },
+  {
+    "company": "NTT DATA Europe & Latam",
+    "logo": "assets/logos/nttdata.jpg",
+    "role": "Full Stack Developer - Junior Engineer",
+    "type": "Jornada completa",
+    "location": "Sevilla, Andalucía, España · Híbrido",
+    "start": "2024-05",
+    "end": "2025-10",
+    "description": [
+      "Trabajando en una aplicación interna para Endesa con un desarrollo en constante evolución.",
+      "Back-End: API REST construida en .NET Framework 4.8, alojada en un servidor IIS. SQL Server para la base de datos, utilizando servicios como SSRS, SSIS y SSAS para análisis de datos, integración y generación de informes.",
+      "Front-End: HTML, JavaScript, jQuery y Bootstrap para desarrollar la interfaz web, alojada en un servidor de Sharepoint.",
+      "Formando parte de un equipo donde utilizamos metodologías ágiles para facilitar el trabajo y la cooperación en equipo."
+    ],
+    "technologies": [".NET Framework 4.8", "SQL Server", "SSRS", "SSIS", "SSAS", "JavaScript", "jQuery", "Bootstrap", "IIS", "SharePoint"]
+  },
+  {
+    "company": "NTT DATA Europe & Latam",
+    "logo": "assets/logos/nttdata.jpg",
+    "role": "Full Stack Developer - Student",
+    "type": "Contrato de prácticas",
+    "location": "Sevilla, Andalucía, España · Híbrido",
+    "start": "2023-10",
+    "end": "2024-04",
+    "description": [
+      "Apoyo en la realización de las siguientes funciones:",
+      "- Procedimientos almacenados en bases de datos",
+      "- Creación/edición de queries contra base de datos",
+      "- Proceso de carga automática (ETL)"
+    ],
+    "technologies": ["JavaScript", "C#", "ETL"]
+  }
+]
