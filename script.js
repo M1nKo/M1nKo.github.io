@@ -84,3 +84,17 @@ document.addEventListener('DOMContentLoaded', () => {
     footerYear.textContent = `© ${currentYear} Javier Barranco Castro`;
   }
 });
+
+const header = document.querySelector('h1');
+const text = header.textContent;
+header.textContent = '';
+
+let i = 0;
+const typing = setInterval(() => {
+  if(i < text.length) {
+    header.textContent += text[i];
+    i++;
+  } else {
+    clearInterval(typing);
+  }
+}, 100);

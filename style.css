@@ -4,7 +4,7 @@
 body {
   margin: 0;
   font-family: "Courier New", monospace;
-  background: #008080 url('assets/gifs/stars.gif');
+  background: #008080 url('assets/gifs/stars.gif') repeat;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -41,18 +41,20 @@ footer {
   text-align: center;
 }
 
-.footer-text{
+.footer-text {
   color: yellow;
   margin: 0;
 }
+
 .footer-subtext {
   color: yellow;
   margin: 0;
 }
-.footer-subtext-div{
-    margin-top: 5px;
-    margin-bottom: 12px;
-    font-size: 13px;
+
+.footer-subtext-div {
+  margin-top: 5px;
+  margin-bottom: 12px;
+  font-size: 13px;
 }
 
 /* =========================
@@ -72,17 +74,20 @@ footer {
 }
 
 .timeline-content h3,
-.job-title h3 {
+.job-title h3,
+.cert-info h3 {
   margin: 0;
 }
 
 .timeline-content h4,
-.job-title h4 {
+.job-title h4,
+.cert-info h4 {
   margin: 5px 0;
   color: navy;
 }
 
-.job-header {
+.job-header,
+.cert-header {
   display: flex;
   align-items: flex-start;
   gap: 15px;
@@ -113,6 +118,9 @@ footer {
   margin-bottom: 10px;
 }
 
+/* =========================
+   BOTONES DE TECNOLOGIAS
+========================= */
 .tech span {
   display: inline-block;
   background: rgb(16 99 0);
@@ -121,8 +129,20 @@ footer {
   margin: 3px;
   font-size: 12px;
   border: 2px outset white;
+  transition: all 0.3s ease;
 }
 
+.tech span:hover {
+  background: limegreen;
+  color: yellow;
+  box-shadow: 0 0 8px yellow, 0 0 15px limegreen;
+  transform: scale(1.2);
+  cursor: pointer;
+}
+
+/* =========================
+   CERTIFICACIONES
+========================= */
 .cert-link {
   display: inline-block;
   margin-top: 5px;
@@ -152,15 +172,45 @@ footer {
     margin-left: 0;
   }
 
+  /* Logos y headers centrados */
   .job-header,
   .cert-header {
     flex-direction: column;
-    align-items: flex-start;
+    align-items: center;
+    text-align: center;
+  }
+
+  .job-title,
+  .cert-info {
+    flex: unset;
   }
 
   .company-logo,
   .cert-logo {
     width: 50px;
     height: 50px;
+    margin-bottom: 10px;
+  }
+
+  /* Tecnologías más pequeñas */
+  .tech span {
+    font-size: 10px;
+    padding: 2px 4px;
+    margin: 2px;
+  }
+
+  /* Mejor legibilidad */
+  body {
+    font-size: 14px;
+  }
+
+  .timeline-content h3,
+  .cert-info h3 {
+    font-size: 16px;
+  }
+
+  .timeline-content h4,
+  .cert-info h4 {
+    font-size: 14px;
   }
 }
